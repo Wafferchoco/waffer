@@ -1,0 +1,29 @@
+{
+  "name": "vanity-address-generator",
+  "version": "1.0.0",
+  "description": "Simple TypeScript vanity Ethereum address generator (for testing/learning).",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/vanity.ts",
+    "run": "npm run start"
+  },
+  "keywords": [
+    "vanity",
+    "ethereum",
+    "wallet",
+    "address",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "ethers": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
